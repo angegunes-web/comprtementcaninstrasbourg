@@ -1,56 +1,31 @@
----
-title: Home
-slug: /
-sections:
-  - type: GenericSection
-    title:
-      text: Unblock your team boost your time to production
-      color: text-dark
-      type: TitleBlock
-    subtitle: Subtitle goes here
-    text: >
-      A Netlify Create website is a git repo that you own. Every code commit is
-      instantly reflected in the visual editor and since every visual edit is a
-      git commit, git workflows and collaboration just work.
-    actions:
-      - label: Get started
-        altText: ''
-        url: /
-        showIcon: false
-        icon: arrowRight
-        iconPosition: right
-        style: secondary
-        elementId: ''
-        type: Button
-      - label: See Tutorials
-        altText: ''
-        url: /
-        showIcon: true
-        icon: arrowRight
-        iconPosition: right
-        style: primary
-        elementId: ''
-        type: Link
-    media:
-      url: /images/main-hero.svg
-      altText: Unblock your team boost your time to production preview
-      elementId: ''
-      type: ImageBlock
-    badge:
-      label: This is a badge
-      color: text-primary
-      type: Badge
-    elementId: ''
-    colors: bg-light-fg-dark
-    styles:
-      self:
-        alignItems: center
-        flexDirection: row
-        padding:
-          - pt-16
-          - pl-16
-          - pb-16
-          - pr-16
+- type: GenericSection
+  title:
+    text: Des solutions concrètes pour mieux vivre avec votre chien
+    color: text-dark
+    type: TitleBlock
+  subtitle: Apprenez à comprendre votre chien et à l’éduquer avec bienveillance
+  text: >
+    Découvrez nos cours en ligne pour créer une relation de confiance avec votre chien grâce à une méthode positive, des outils concrets et des résultats durables.
+  actions:
+    - label: Voir les cours
+      url: /courses
+      style: primary
+      type: Button
+  media:
+    url: /images/main-hero.svg
+    altText: Illustration éducation canine
+    type: ImageBlock
+  colors: bg-light-fg-dark
+  styles:
+    self:
+      alignItems: center
+      flexDirection: row
+      padding:
+        - pt-16
+        - pl-16
+        - pb-16
+        - pr-16
+
   - type: FeaturedItemsSection
     title:
       text: Key Benefits
